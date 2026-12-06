@@ -1,0 +1,12 @@
+.build/
+build/
+.swiftpm/
+*.xcuserstate
+.vscode/
+.DS_Store
+# Private reference material and measurement output: never tracked.
+reference/
+recordings/
+*.mp4
+*.mov
+*.trace
